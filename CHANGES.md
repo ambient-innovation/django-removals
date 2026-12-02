@@ -1,5 +1,12 @@
 # Changelog
 
+**1.6.2** (2026-12-02)
+  * Declared the licence as an SPDX expression with `license-files` instead of the licence classifier; the build
+    requires `hatchling>=1.27`
+  * Each tox environment installs its Django version together with the package's dependencies and runs `uv pip check`
+    before the tests
+  * The CI lists its test jobs explicitly and gives each job its own uv cache key
+
 **1.6.1** (2026-11-18)
   * Switched the maintenance tooling from ambient-package-update to package-foundry; its configuration now lives in
     `.package-foundry/`
